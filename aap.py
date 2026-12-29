@@ -1,5 +1,4 @@
 # this code is form https://github.com/ajaychaudhary4258/flask-docker-ec2.git
-# flask app
 from flask import Flask, render_template
 app = Flask(__name__)
 
